@@ -1,0 +1,16 @@
+AI & Software Tools Used: DOE Workbench, Gemini
+
+Purpose:
+- DOE Workbench:
+  Used to build the 2^k full factorial designs, enter and check the
+  response data in standard order, compute factor effects and ANOVA
+  statistics, run residual diagnostics and Box-Cox transformations,
+  generate model plots, and export the project files and PDF reports.
+
+- Gemini:
+  Used only as a learning guide to understand the activity workflow,
+  clarify statistical and DOE concepts (such as Lenth's method,
+  curvature testing, residual diagnostics, and Box-Cox log
+  transformations), verify manual hand calculations and activation
+  energy formulas, and guide how to interpret the results in my own
+  words.
